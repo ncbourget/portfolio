@@ -3,9 +3,6 @@ name: Publish portfolio
 on:
   push:
     branches: [main]
-    paths:
-      - 'version 2/**'
-      - '.github/workflows/pages.yml'
   workflow_dispatch:
 
 permissions:
@@ -28,10 +25,12 @@ jobs:
         uses: actions/checkout@v6
       - name: Configure Pages
         uses: actions/configure-pages@v5
-      - name: Upload version 2
+      - name: Gather site files
+        run: rsync -a --exclude='.*' --exclude='tools/' --exclude='*.md' ./ _site/
+      - name: Upload site
         uses: actions/upload-pages-artifact@v4
         with:
-          path: 'version 2'
+          path: _site
       - name: Publish site
         id: deployment
         uses: actions/deploy-pages@v4
