@@ -6,7 +6,7 @@
     function sizeArchive() {
       const style = getComputedStyle(grid);
       const columns = style.gridTemplateColumns.split(' ').length;
-      const tiles = grid.querySelectorAll('.archive-item');
+      const tiles = grid.querySelectorAll('.archive-item:not([hidden])');
       if (!tiles.length) return;
       const ratio = getComputedStyle(tiles[0]).aspectRatio.split('/').map(Number);
       const aspect = ratio[0] / (ratio[1] || 1);
