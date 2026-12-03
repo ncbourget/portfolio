@@ -178,6 +178,7 @@ document.querySelectorAll('.archive-item').forEach(function (tile) {
   if (!side) return;
   function check() {
     side.classList.toggle('more', side.scrollTop + side.clientHeight < side.scrollHeight - 2);
+    side.classList.toggle('scrolled', side.scrollTop > 2);
   }
   side.addEventListener('scroll', check, {passive: true});
   addEventListener('resize', check);
