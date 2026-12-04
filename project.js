@@ -179,17 +179,20 @@ if (zoomableImages.length) {
     <button class="image-lightbox-close" type="button" aria-label="Close image">×</button>
     <figure class="image-lightbox-frame">
       <img alt="">
+      <figcaption class="image-lightbox-caption"></figcaption>
     </figure>
   `;
 
   document.body.append(lightbox);
 
   const lightboxImage = lightbox.querySelector("img");
+  const lightboxCaption = lightbox.querySelector("figcaption");
   const closeButton = lightbox.querySelector(".image-lightbox-close");
 
   const openLightbox = (image) => {
     lightboxImage.src = image.currentSrc || image.src;
     lightboxImage.alt = image.alt || "";
+    lightboxCaption.textContent = image.alt || "";
     lightbox.classList.add("is-open");
     lightbox.setAttribute("aria-hidden", "false");
     document.documentElement.classList.add("lightbox-open");

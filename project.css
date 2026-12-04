@@ -43,7 +43,7 @@
 .model-embed iframe {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 6;
+  aspect-ratio: 2 / 1;
   border: 0;
   background: var(--gray);
 }
@@ -256,7 +256,7 @@
 .detail-page .project-index-links a[aria-current="location"] { background: #fff; }
 .detail-page .project-description p { text-indent: 0; }
 .detail-page .project-description a { text-decoration: underline; text-underline-offset: 3px; }
-.detail-page .project-links { display: flex; flex-direction: column; align-items: start; }
+.detail-page .project-links { display: flex; flex-direction: column; align-items: start; gap: 0; }
 .detail-page .project-text-link { line-height: 1.5; }
 .detail-page .project-facts { margin: 24px 0 0; }
 .detail-page .project-facts div { margin-bottom: 12px; }
@@ -387,4 +387,5 @@ html body.detail-page .project-intro .project-heading p,html body.detail-page .p
 body.detail-page .project-notes{scrollbar-width:none}body.detail-page .project-notes::-webkit-scrollbar{display:none}
 @media(min-width:701px){body.detail-page .project-notes.more{-webkit-mask-image:linear-gradient(#000 calc(100% - 70px),transparent);mask-image:linear-gradient(#000 calc(100% - 70px),transparent)}}
 html body.detail-page .project-intro .project-skills{list-style:none;margin:0;padding:0;color:var(--site-accent)}html body.detail-page .project-intro .project-skills li::before{content:"\269C\FE0E";margin-right:.4em}
-html body.detail-page .project-intro .project-heading h1{margin:0 0 11.4px}html body.detail-page .project-intro .project-heading .project-date{margin:11.4px 0 0;text-align:left}@media(min-width:701px){body.detail-page .project-notes.scrolled{-webkit-mask-image:linear-gradient(transparent,#000 70px);mask-image:linear-gradient(transparent,#000 70px)}body.detail-page .project-notes.scrolled.more{-webkit-mask-image:linear-gradient(transparent,#000 70px,#000 calc(100% - 70px),transparent);mask-image:linear-gradient(transparent,#000 70px,#000 calc(100% - 70px),transparent)}}
+html body.detail-page .project-intro .project-heading h1{margin:0 0 11.4px}html body.detail-page .project-intro .project-heading .project-date{margin:11.4px 0 0;text-align:left}@media(min-width:701px){body.detail-page .project-notes.scrolled{-webkit-mask-image:linear-gradient(transparent,#000 70px);mask-image:linear-gradient(transparent,#000 70px)}body.detail-page .project-notes.scrolled.more{-webkit-mask-image:linear-gradient(transparent,#000 70px,#000 calc(100% - 70px),transparent);mask-image:linear-gradient(transparent,#000 70px,#000 calc(100% - 70px),transparent)}}body.detail-page .image-lightbox-frame{transform:translateY(-4vh)}body.detail-page .image-lightbox-caption{margin-top:10px;font-size:var(--body-copy);line-height:1.5;color:var(--site-accent);text-align:left;width:0;min-width:100%}body.detail-page .image-lightbox-caption:empty{display:none}
+.video-pair img{display:block;width:100%;height:100%;aspect-ratio:9/16;object-fit:cover}
